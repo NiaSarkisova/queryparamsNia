@@ -1,0 +1,5 @@
+<input type="text" (keyup)="findtxt($event)" placeholder="Search..." />
+
+<ul>
+  <li *ngFor="let name of filteredUsernames$ | async">{{ name }}</li>
+</ul>
